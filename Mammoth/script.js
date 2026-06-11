@@ -7,7 +7,7 @@
  * APP CONFIG - Centralized configuration
  */
 const APP_CONFIG = {
-  WEBHOOK_URL: 'https://moncaio.app.n8n.cloud/webhook/agendamento',
+  WEBHOOK_URL: 'https://*****************************',
   SCROLL_THRESHOLD: 40,
   FORM_VALIDATION_DELAY: 300,
   DOM_SELECTORS: {
